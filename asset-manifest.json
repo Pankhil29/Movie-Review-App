@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Movie-Review-App/static/css/main.41215f20.css",
+    "main.js": "/Movie-Review-App/static/js/main.135b1e6b.js",
+    "static/js/453.a0156488.chunk.js": "/Movie-Review-App/static/js/453.a0156488.chunk.js",
+    "index.html": "/Movie-Review-App/index.html",
+    "main.41215f20.css.map": "/Movie-Review-App/static/css/main.41215f20.css.map",
+    "main.135b1e6b.js.map": "/Movie-Review-App/static/js/main.135b1e6b.js.map",
+    "453.a0156488.chunk.js.map": "/Movie-Review-App/static/js/453.a0156488.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.41215f20.css",
+    "static/js/main.135b1e6b.js"
+  ]
+}
